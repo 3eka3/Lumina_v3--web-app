@@ -1,5 +1,4 @@
-<img width="1911" height="923" alt="Screenshot from 2026-04-29 03-18-57" src="https://github.com/user-attachments/assets/783bf7b1-b121-4ebd-8993-a5e9150d684e" /><div align="center">
-
+<div align="center">
 # 💡 Lumina Learning Platform
 
 **A smart, AI-powered web learning platform that makes education engaging and intelligent.**
@@ -47,19 +46,19 @@ Session-based login with **BCrypt** password hashing. No plain-text passwords, e
 ## 📸 Screenshots
 
 ### 🏠 Home / Login Screen
-![Home Screen](<img width="1911" height="923" alt="Screenshot from 2026-04-29 03-18-57" src="https://github.com/user-attachments/assets/18c8da93-1f78-41bc-9143-56bbd06aed4a" />
+(<img width="1911" height="923" alt="Screenshot from 2026-04-29 03-18-57" src="https://github.com/user-attachments/assets/18c8da93-1f78-41bc-9143-56bbd06aed4a" />
 )
 
 ### 📚 Subject Selection
-![Subject Selection](<img width="1911" height="920" alt="Screenshot from 2026-04-29 03-19-47" src="https://github.com/user-attachments/assets/7ba10bad-0a92-4623-a0e4-ca4428f2d992" />
+(<img width="1911" height="920" alt="Screenshot from 2026-04-29 03-19-47" src="https://github.com/user-attachments/assets/7ba10bad-0a92-4623-a0e4-ca4428f2d992" />
 )
 
 ### 📝 Quiz Interface
-![Quiz Interface](<img width="1910" height="919" alt="Screenshot from 2026-04-29 03-20-35" src="https://github.com/user-attachments/assets/248f2881-c363-4b4b-a233-0dde9c509dbf" />
+(<img width="1910" height="919" alt="Screenshot from 2026-04-29 03-20-35" src="https://github.com/user-attachments/assets/248f2881-c363-4b4b-a233-0dde9c509dbf" />
 )
 
 ### 🤖 PDF Chat Assistant
-![PDF Assistant](<img width="1839" height="694" alt="image" src="https://github.com/user-attachments/assets/8990972a-0009-4e56-b4ca-807529f49180" />
+(<img width="1839" height="694" alt="image" src="https://github.com/user-attachments/assets/8990972a-0009-4e56-b4ca-807529f49180" />
 <img width="1854" height="399" alt="image" src="https://github.com/user-attachments/assets/a5a0b69d-b209-4526-a1c7-39217553a340" />
 <img width="1862" height="774" alt="image" src="https://github.com/user-attachments/assets/21e67a33-6ab5-4482-aacc-9dc9f7813391" />
 
@@ -67,7 +66,7 @@ Session-based login with **BCrypt** password hashing. No plain-text passwords, e
 )
 
 ### 📊 Score Dashboard
-![Score Dashboard](<img width="1909" height="925" alt="Screenshot from 2026-04-29 03-21-03" src="https://github.com/user-attachments/assets/25a4b07c-768a-4200-8e9d-a0619cfe19ae" />)
+(<img width="1909" height="925" alt="Screenshot from 2026-04-29 03-21-03" src="https://github.com/user-attachments/assets/25a4b07c-768a-4200-8e9d-a0619cfe19ae" />)
 
 ---
 
