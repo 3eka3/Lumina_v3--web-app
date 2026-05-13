@@ -1,297 +1,272 @@
-<div align="center">
-  <img width="323" height="247" alt="image" src="https://github.com/user-attachments/assets/a2a36fb1-d265-4a72-95d7-57c7134b9e5e" />
+# ✦ Lumina — Smart Learning Platform
 
-# 💡 Lumina Learning Platform
-
-**A smart, AI-powered web learning platform that makes education engaging and intelligent.**
-
-[![Java](https://img.shields.io/badge/Java-21-orange?style=for-the-badge&logo=openjdk)](https://openjdk.org/)
-[![Spring Boot](https://img.shields.io/badge/Spring_Boot-3.4.3-6DB33F?style=for-the-badge&logo=springboot)](https://spring.io/projects/spring-boot)
-[![MySQL](https://img.shields.io/badge/MySQL-8.0-4479A1?style=for-the-badge&logo=mysql&logoColor=white)](https://www.mysql.com/)
-[![Ollama](https://img.shields.io/badge/Ollama-AI-black?style=for-the-badge)](https://ollama.com/)
-[![Maven](https://img.shields.io/badge/Maven-Build-C71A36?style=for-the-badge&logo=apachemaven)](https://maven.apache.org/)
-
-[Features](#-features) • [Screenshots](#-screenshots) • [Getting Started](#-getting-started) • [API](#-api-overview) • [Project Structure](#-project-structure)
-
-</div>
+> A full-stack student learning platform built with Spring Boot, MySQL, and a local AI engine powered by Ollama. Students study subject essays, take randomized quizzes, and track their progress. Teachers manage content through a dedicated dashboard. PDFs can be uploaded for instant AI-generated summaries and quizzes.
 
 ---
 
-## ✨ Features
+## Screenshots
 
-### 🎓 Structured Learning System
-Read essays and take quizzes across **5 subjects** at **3 difficulty levels**. Score 7/10 or higher to unlock the next level.
+[Login]<img width="1909" height="920" alt="image" src="https://github.com/user-attachments/assets/10a530e0-f4b7-4cbe-81f5-f1e70b98a1d4" />
+[Dashboard]<img width="1919" height="922" alt="image" src="https://github.com/user-attachments/assets/5460a845-3d9e-43cc-8f60-d2e3ecc25619" />
+[Quiz]<img width="1916" height="923" alt="image" src="https://github.com/user-attachments/assets/e3823797-4b70-4978-9db9-42bccfc67a1e" />
+[Teacher]<img width="1916" height="923" alt="image" src="https://github.com/user-attachments/assets/31ee35d1-9fc4-4f69-ae2b-8b9f5b88e6af" />
 
-| Subject | Levels Available |
-|---|---|
-| 📐 Math | Easy → Medium → Hard |
-| 📖 History | Easy → Medium → Hard |
-| 🧬 Biology | Easy → Medium → Hard |
-| 🌍 Geography | Easy → Medium → Hard |
-| ✏️ English | Easy → Medium → Hard |
+## Features
 
-### 🤖 AI-Powered PDF Assistant
-Upload any PDF and Lumina will instantly:
-- Detect the **subject** and **difficulty level** automatically
-- Generate a clean **summary** of the content
-- Create **10 practice questions** based on the material
-- Let you **chat with your document** in a persistent conversation
+### Student
+- 5 subjects — Math, History, Biology, Geography, English
+- 3 difficulty levels per subject — Easy, Medium, Hard
+- Randomized quizzes (10 questions each, `ORDER BY RAND()`)
+- Pass threshold: 7/10 to unlock the next level
+- Progress map showing which levels are beaten
+- Daily streak tracker
+- Global leaderboard
+- Personal scores with percentage bars
+- Settings page — change password, delete account
+- PDF upload — AI summary, auto subject/difficulty detection, 10 quiz questions
 
-### 📊 Score Tracking
-Every quiz attempt is saved and tied to your account — view your full history at any time.
+### Teacher
+- Dedicated dashboard with live stats
+- Add, edit and delete questions
+- Subject/level filter and search on question manager
+- View full student score history
 
-### 🔐 Secure Authentication
-Session-based login with **BCrypt** password hashing. No plain-text passwords, ever.
-
----
-
-## 📸 Screenshots
-
-### 🏠 Home / Login Screen
-<img width="1911" height="923" alt="Screenshot from 2026-04-29 03-18-57" src="https://github.com/user-attachments/assets/18c8da93-1f78-41bc-9143-56bbd06aed4a" />
-
-
-### 📚 Subject Selection
-<img width="1911" height="920" alt="Screenshot from 2026-04-29 03-19-47" src="https://github.com/user-attachments/assets/7ba10bad-0a92-4623-a0e4-ca4428f2d992" />
-
-
-### 📝 Quiz Interface
-<img width="1910" height="919" alt="Screenshot from 2026-04-29 03-20-35" src="https://github.com/user-attachments/assets/248f2881-c363-4b4b-a233-0dde9c509dbf" />
-
-
-### 🤖 PDF Chat Assistant
-<img width="1839" height="694" alt="image" src="https://github.com/user-attachments/assets/8990972a-0009-4e56-b4ca-807529f49180" />
-<img width="1854" height="399" alt="image" src="https://github.com/user-attachments/assets/a5a0b69d-b209-4526-a1c7-39217553a340" />
-<img width="1862" height="774" alt="image" src="https://github.com/user-attachments/assets/21e67a33-6ab5-4482-aacc-9dc9f7813391" />
-
-
-
-
-### 📊 Score Dashboard
-<img width="1909" height="925" alt="Screenshot from 2026-04-29 03-21-03" src="https://github.com/user-attachments/assets/25a4b07c-768a-4200-8e9d-a0619cfe19ae" />
+### AI (PDF Tool)
+- Upload any text-based PDF (up to 20MB)
+- Extractive compression — pure Java TF-IDF algorithm reduces large docs before sending to AI
+- Local AI via Ollama — no cloud, no API key, no cost
+- Auto-detects subject and difficulty level
+- Generates structured 3-paragraph summary
+- Generates 10 quiz questions with Easy/Medium/Hard tags
+- Chat with your PDF — ask questions, AI answers from document content
+- Full chat history saved per PDF
 
 ---
 
-## 🚀 Getting Started
+## Tech Stack
 
-### Prerequisites
-
-Before you begin, make sure you have the following installed:
-
-- ☕ **Java 21+**
-- 📦 **Maven 3.8+**
-- 🐬 **MySQL 8+**
-- 🤖 **[Ollama](https://ollama.com)** (for AI features)
+| Layer | Technology |
+|-------|-----------|
+| Backend | Java 21, Spring Boot 3.4 |
+| Database | MySQL 8, Hibernate JPA |
+| Security | Spring Security 6, BCrypt |
+| AI | Ollama (local), phi3:mini model |
+| PDF | Apache PDFBox 3.x |
+| HTTP Client | Spring WebFlux (WebClient) |
+| Frontend | Vanilla JS SPA, HTML5, CSS3 |
+| Templates | Thymeleaf |
+| Build | Maven |
 
 ---
 
-### 1. Clone the Repository
+## Project Structure
+
+```
+src/main/java/com/lumina/
+├── config/
+│   ├── SecurityConfig.java          # Spring Security — roles, sessions, CSRF
+│   ├── DataSeeder.java              # Seeds 75 questions + 15 essays on startup
+│   └── GlobalExceptionHandler.java  # Custom 404/500 error pages
+├── model/
+│   ├── User.java                    # Users with roles (STUDENT, TEACHER, ADMIN)
+│   ├── Question.java                # Quiz questions with subject/level/answer
+│   ├── Essay.java                   # Reading material per subject/level
+│   ├── Score.java                   # Quiz attempt records
+│   ├── PdfSummary.java              # Uploaded PDF metadata + AI output
+│   └── PdfChatMessage.java          # Chat history per PDF
+├── repository/
+│   ├── UserRepository.java
+│   ├── QuestionRepository.java      # ORDER BY RAND() for randomized quizzes
+│   ├── EssayRepository.java
+│   ├── ScoreRepository.java         # Leaderboard, streak, progress queries
+│   ├── PdfSummaryRepository.java
+│   └── PdfChatRepository.java
+├── service/
+│   ├── AuthService.java             # Registration, login, BCrypt hashing
+│   ├── LearningService.java         # Pass/fail logic, level progression
+│   ├── QuestionService.java         # Random question fetching
+│   ├── EssayService.java            # Essay fetching
+│   ├── ScoreService.java            # Scores, streaks, leaderboard, progress
+│   ├── AiService.java               # Ollama WebClient wrapper
+│   ├── PdfService.java              # PDF processing pipeline
+│   └── EmailService.java            # Optional email (disabled by default)
+├── controller/
+│   ├── ApiAuthController.java       # POST /api/auth/login|register|logout
+│   ├── RegisterController.java      # POST /register (form-based)
+│   ├── ViewController.java          # Page routing, role-based redirect
+│   ├── LearningController.java      # GET /api/learning/essay|quiz, POST /submit
+│   ├── ScoreController.java         # GET /api/scores, /leaderboard, /progress
+│   ├── PdfController.java           # POST /api/pdf/upload, chat endpoints
+│   ├── TeacherController.java       # GET /api/teacher/stats
+│   ├── AdminQuestionController.java # CRUD /teacher/questions
+│   └── SettingsController.java      # Password change, account deletion
+└── LuminaApplication.java           # Entry point
+```
+
+---
+
+## Prerequisites
+
+- Java 21+
+- Maven 3.8+
+- MySQL 8+
+- [Ollama](https://ollama.com) (for PDF AI features)
+
+---
+
+## Setup
+
+### 1. Clone the repository
 
 ```bash
-git clone https://github.com/3eka3/lumina.git
+git clone https://github.com/your-username/lumina.git
 cd lumina
 ```
 
-### 2. Set Up the Database
+### 2. Configure the database
 
-Run this in your MySQL client — the app will create all tables automatically on first launch:
-
-```sql
-CREATE DATABASE lumina_db;
-```
-
-### 3. Configure the Application
-
-Open `src/main/resources/application.properties` and update your credentials:
+Open `src/main/resources/application.properties` and update these 3 lines:
 
 ```properties
-spring.datasource.url=jdbc:mysql://localhost:3306/lumina_db?createDatabaseIfNotExist=true&useSSL=false&serverTimezone=UTC
-spring.datasource.username=root
-spring.datasource.password=YourPasswordHere
+spring.datasource.url=jdbc:mysql://localhost:3306/lumina_db?createDatabaseIfNotExist=true
+spring.datasource.username=YOUR_MYSQL_USERNAME
+spring.datasource.password=YOUR_MYSQL_PASSWORD
 ```
 
-### 4. Set Up Ollama (AI Features)
+### 3. Create a teacher account (after first run)
 
-Pull the default model and start the server:
+After the app starts for the first time, run this SQL in MySQL Workbench:
 
-```bash
-ollama pull phi3:mini
-ollama serve
+```sql
+USE lumina_db;
+UPDATE users SET role = 'TEACHER' WHERE username = 'your_username';
 ```
 
-> 💡 You can use a different model by changing `ollama.model` in `application.properties`. Larger models give better results but are slower.
-
-### 5. Run the App
+### 4. Run the application
 
 ```bash
 mvn spring-boot:run
 ```
 
-Open your browser and go to **[http://localhost:8080](http://localhost:8080)** 🎉
+First run will:
+- Auto-create all database tables via Hibernate
+- Seed 75 questions (15 per subject per level)
+- Seed 15 essays (1 per subject per level)
+
+Open your browser at **http://localhost:8080**
 
 ---
 
-## 🗂️ Project Structure
+## AI / PDF Setup (Optional)
 
-```
-lumina/
-├── src/main/java/com/lumina/
-│   ├── config/
-│   │   ├── DataSeeder.java          # Seeds all essays & questions on startup
-│   │   └── SecurityConfig.java      # Spring Security setup
-│   ├── controller/
-│   │   ├── AuthController.java      # Register, login, logout
-│   │   ├── LearningController.java  # Essays, quizzes, submission
-│   │   ├── PdfController.java       # PDF upload, summary, chat
-│   │   └── ScoreController.java     # Score history
-│   ├── dto/                         # Request body classes
-│   ├── model/                       # JPA entities
-│   │   ├── User.java
-│   │   ├── Essay.java
-│   │   ├── Question.java
-│   │   ├── Score.java
-│   │   ├── PdfSummary.java
-│   │   └── PdfChatMessage.java
-│   ├── repository/                  # Spring Data JPA repositories
-│   └── service/
-│       ├── AiService.java           # Ollama API integration
-│       ├── AuthService.java         # Auth logic + BCrypt
-│       ├── LearningService.java     # Quiz evaluation & progression
-│       ├── PdfService.java          # PDF extraction + AI summarization
-│       ├── QuestionService.java
-│       ├── EssayService.java
-│       └── ScoreService.java
-├── src/main/resources/
-│   ├── application.properties
-│   └── static/
-│       ├── index.html               # Single-page frontend
-│       ├── js/app.js
-│       └── css/style.css
-└── pom.xml
+The PDF feature requires Ollama running locally.
+
+### Install Ollama (Linux)
+
+```bash
+curl -fsSL https://ollama.com/install.sh | sh
+ollama pull phi3:mini
+ollama serve
 ```
 
----
+### Configure Ollama as a service (recommended)
 
-## 🛠️ Tech Stack
+```bash
+sudo nano /etc/systemd/system/ollama.service
+```
 
-| Layer | Technology |
-|---|---|
-| **Language** | Java 21 |
-| **Framework** | Spring Boot 3.4.3 |
-| **Database** | MySQL 8 + Spring Data JPA |
-| **Security** | Spring Security (session-based) + BCrypt |
-| **AI** | Ollama (local LLM) via Spring WebFlux `WebClient` |
-| **PDF Processing** | Apache PDFBox 3.0.1 |
-| **Frontend** | Vanilla HTML / CSS / JavaScript |
-| **Build** | Maven |
+Add under `[Service]`:
+```
+Environment="OLLAMA_KEEP_ALIVE=60m"
+Environment="OLLAMA_GPU_LAYERS=-1"
+```
 
----
+```bash
+sudo systemctl daemon-reload
+sudo systemctl enable ollama
+sudo systemctl start ollama
+```
 
-## 📡 API Overview
+### Install Ollama (Windows/Mac)
 
-### 🔐 Auth — `/api/auth`
-
-| Method | Endpoint | Description |
-|---|---|---|
-| `POST` | `/register` | Create a new account |
-| `POST` | `/login` | Log in and start a session |
-| `POST` | `/logout` | End the current session |
-| `GET` | `/me` | Get the currently logged-in user |
-
-### 📚 Learning — `/api/learning`
-
-| Method | Endpoint | Description |
-|---|---|---|
-| `GET` | `/subjects` | List all available subjects |
-| `GET` | `/essay/{subject}/{level}` | Fetch the essay for a subject/level |
-| `GET` | `/quiz/{subject}/{level}` | Get 10 randomized questions |
-| `POST` | `/quiz/submit` | Submit answers and receive a score |
-
-### 🤖 PDF — `/api/pdf`
-
-| Method | Endpoint | Description |
-|---|---|---|
-| `POST` | `/upload` | Upload a PDF (max 20 MB) |
-| `GET` | `/history` | List all your uploaded PDFs |
-| `GET` | `/{id}` | Get a specific PDF summary |
-| `POST` | `/{id}/chat` | Send a message about a PDF |
-| `GET` | `/{id}/chat` | Get chat history for a PDF |
-| `DELETE` | `/{id}/chat` | Clear the chat history |
-| `GET` | `/status` | Check if Ollama is running |
-
----
-
-## ⚙️ Configuration Reference
-
-```properties
-# Server
-server.port=8080
-
-# MySQL
-spring.datasource.url=jdbc:mysql://localhost:3306/lumina_db
-spring.datasource.username=root
-spring.datasource.password=YourPassword
-
-# JPA
-spring.jpa.hibernate.ddl-auto=update
-
-# Session
-server.servlet.session.timeout=30m
-
-# Ollama AI
-ollama.url=http://localhost:11434
-ollama.model=phi3:mini
-
-# PDF Upload Limit
-spring.servlet.multipart.max-file-size=20MB
-spring.servlet.multipart.max-request-size=20MB
+Download from [ollama.com](https://ollama.com) and run:
+```bash
+ollama pull phi3:mini
 ```
 
 ---
 
-## ⚠️ Known Limitations
+## Default Accounts
 
-- **Scanned PDFs** (image-only) are not supported — text must be digitally embedded
-- **Encrypted / password-protected PDFs** will be rejected at upload
-- PDF chat context is capped at **4,000 characters** to keep local AI responses fast
-- AI response time depends on your hardware and the Ollama model you choose
-
----
-
-## 🔮 Future Enhancements
-
-- [ ] Add more subjects (Physics, Chemistry, Computer Science)
-- [ ] Leaderboard and achievements system
-- [ ] Spaced repetition algorithm for quiz scheduling
-- [ ] Dark / light theme toggle
-- [ ] Export scores to PDF or Excel
-- [ ] Support for multiple AI model selection in the UI
-- [ ] Admin dashboard for content management
+| Role | How to create |
+|------|--------------|
+| Student | Register at `/register` |
+| Teacher | Register then run the SQL above to set role |
 
 ---
 
-## 🤝 Contributing
+## Database Schema
 
-Contributions are welcome! Feel free to open an issue or submit a pull request.
+Tables are auto-created by Hibernate on first run:
 
-1. Fork the repository
-2. Create your feature branch: `git checkout -b feature/amazing-feature`
-3. Commit your changes: `git commit -m 'Add amazing feature'`
-4. Push to the branch: `git push origin feature/amazing-feature`
-5. Open a Pull Request
-
----
-
-## 📬 Contact
-
-**Abdelrhman Ahmed** — [abdelrhmanalsweed@gmail.com](mailto:abdelrhmanalsweed@gmail.com)
-
-GitHub: [@3eka3](https://github.com/3eka3)
+```
+users              — id, username, password (BCrypt), role, created_at
+questions          — id, subject, level, prompt, answer
+essays             — id, subject, level, title, content
+scores             — id, username, subject, level, score, total, attempted_at
+pdf_summaries      — id, username, file_name, summary, generated_questions,
+                     detected_subject, detected_difficulty, word_count,
+                     page_count, extracted_text, created_at
+pdf_chat_messages  — id, summary_id, username, role, content, created_at
+```
 
 ---
 
-<div align="center">
+## API Endpoints
 
-Made with ❤️ by Abdelrhman
+### Auth
+| Method | Endpoint | Description |
+|--------|----------|-------------|
+| POST | `/api/auth/register` | Register new student |
+| POST | `/api/auth/login` | Login |
+| POST | `/api/auth/logout` | Logout |
+| GET  | `/api/auth/me` | Get current session user |
 
-</div>
+### Learning
+| Method | Endpoint | Description |
+|--------|----------|-------------|
+| GET | `/api/learning/subjects` | List all subjects |
+| GET | `/api/learning/essay/{subject}/{level}` | Get essay |
+| GET | `/api/learning/quiz/{subject}/{level}` | Get 10 random questions |
+| POST | `/api/learning/quiz/submit` | Submit answers, get score |
+
+### Scores
+| Method | Endpoint | Description |
+|--------|----------|-------------|
+| GET | `/api/scores` | Personal score history |
+| GET | `/api/scores/progress` | Progress map + streak |
+| GET | `/api/scores/leaderboard` | Top 10 users |
+
+### PDF
+| Method | Endpoint | Description |
+|--------|----------|-------------|
+| POST | `/api/pdf/upload` | Upload PDF, returns summary + questions |
+| GET  | `/api/pdf/history` | All uploads for current user |
+| POST | `/api/pdf/{id}/chat` | Send chat message about a PDF |
+| GET  | `/api/pdf/{id}/chat` | Get chat history |
+| GET  | `/api/pdf/status` | Check if Ollama is running |
+
+### Teacher (requires TEACHER or ADMIN role)
+| Method | Endpoint | Description |
+|--------|----------|-------------|
+| GET | `/api/teacher/stats` | Dashboard stats |
+| POST | `/teacher/questions/create` | Add question |
+| POST | `/teacher/questions/{id}/update` | Edit question |
+| POST | `/teacher/questions/{id}/delete` | Delete question |
+
+---
+
+
+## License
+
+This project is for educational purposes.
